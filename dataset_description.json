@@ -61,14 +61,15 @@
       "Version": "draft (unpublished; 3 assets, SHA-256 snapshot 2026-10-06)"
     },
     {
-      "DOI": "doi:10.5061/dryad.d2547d840",
-      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.d2547d840"
+      "DOI": "10.5061/dryad.d2547d840",
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.d2547d840",
+      "Version": "1"
     }
   ],
   "GeneratedBy": [
     {
       "Name": "b2dandi_npx_bids.py (iEEG-NEMAR campaign, batch 2, 2026-10)",
-      "Description": "Writes acquisition/ElectricalSeriesLFP of each NWB file as BrainVision INT_16 with resolution = NWB conversion (4.6875 µV per bit): the .eeg files hold exactly the stored int16 samples. The 30 kHz AP band is not converted and remains in the original NWB files copied byte-identically into sourcedata/."
+      "Description": "Writes acquisition/ElectricalSeriesLFP of each NWB file as BrainVision INT_16 with resolution = NWB conversion (4.6875 \u00b5V per bit): the .eeg files hold exactly the stored int16 samples. The 30 kHz AP band is not converted and remains in the original NWB files copied byte-identically into sourcedata/."
     }
   ],
   "DatasetDOI": "10.82901/nemar.nm000370",
